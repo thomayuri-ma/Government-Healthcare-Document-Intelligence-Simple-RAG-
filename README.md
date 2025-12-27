@@ -1,6 +1,5 @@
 # Government-Healthcare-Document-Intelligence-Simple-RAG-
 
-# Government & Healthcare Document Intelligence (Simple RAG)
 
 This project demonstrates a simple Retrieval-Augmented Generation (RAG) system for querying government and healthcare documents using semantic search.  
 It focuses on clarity, correctness, and real-world relevance rather than heavy frameworks.
